@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Rock Paper Scissors</h1>
+
+    <!-- Score Board -->
+    <div class="scoreboard">
+      <div class="score-card">
+        <span class="score-label">Rounds</span>
+        <span class="score-val" id="rounds">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Wins</span>
+        <span class="score-val win" id="wins">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Losses</span>
+        <span class="score-val loss" id="losses">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Draws</span>
+        <span class="score-val" id="draws">0</span>
+      </div>
+    </div>
+
+    <!-- Streak Tracker -->
+    <div class="streak" id="streak-box" style="display:none;">
+      🔥 <span id="streak-text"></span>
+    </div>
+
+    <!-- Choices -->
+    <div class="choices">
+      <button class="choice-btn" onclick="play('rock')">
+        <span class="icon">✊</span>
+        <span>Rock</span>
+      </button>
+      <button class="choice-btn" onclick="play('paper')">
+        <span class="icon">✋</span>
+        <span>Paper</span>
+      </button>
+      <button class="choice-btn" onclick="play('scissors')">
+        <span class="icon">✌️</span>
+        <span>Scissors</span>
+      </button>
+    </div>
+
+    <!-- Result Display -->
+    <div class="result-box" id="result-box">
+      <p class="idle">Choose a move to begin!</p>
+    </div>
+
+    <!-- Move History -->
+    <div class="history-section" id="history-section" style="display:none;">
+      <h2 class="history-title">Move History</h2>
+      <ul class="history-list" id="history-list"></ul>
+    </div>
+
+    <!-- Reset Button -->
+    <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
